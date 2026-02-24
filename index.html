@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Application Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <!-- tailwind.config.js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <!-- icon link -->
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4076/4076501.png">
+    <link rel="stylesheet" href="./tailwind.confi.js">
+</head>
+<body>
+
+  <header class="dashboard">
+    <h1>Job Application Tracker</h1>
+
+    <div class="stats">
+      <div class="stat-card">
+        <h3>All Jobs</h3>
+        <p id="allCount">8</p>
+      </div>
+      <div class="stat-card">
+        <h3>Interview</h3>
+        <p id="interviewCount">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Rejected</h3>
+        <p id="rejectedCount">0</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="jobs-section">
+
+    <div class="section-header">
+      <h2 id="sectionTitle">Available Jobs</h2>
+      <span id="tabCount">8 Jobs</span>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="all">All</button>
+      <button class="tab" data-tab="interview">Interview</button>
+      <button class="tab" data-tab="rejected">Rejected</button>
+    </div>
+
+    <div id="jobContainer" class="job-container"></div>
+
+    <div id="emptyState" class="empty hidden">
+      <img src="https://cdn-icons-png.flaticon.com/512/4076/4076501.png" width="100">
+      <h3>No Jobs Available</h3>
+      <p>No jobs added in this section yet.</p>
+    </div>
+
+  </section>
+
+  <script src="js.js"></script>
+</body>
+</html>
